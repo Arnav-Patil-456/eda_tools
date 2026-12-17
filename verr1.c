@@ -19,7 +19,7 @@ void or(struct gate *g){
 }
 
 void not(struct gate *g){
-    g->output = g->a && g->b;
+    g->output = !g->a ;
 
 }
 
